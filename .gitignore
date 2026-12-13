@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+build/
+dist/
+# venvs / caches
+venv/
+.venv/
+env/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+# scratch / throwaway experiments (not shipped)
+scratch/
+# OS / editor
+.DS_Store
+*.swp
+*~
